@@ -16,7 +16,7 @@ Next Step:
 ## Entries
 
 ### Entry 1
-Date: 2026-11-09
+Date: 2026-10-04
 Question/Defect: Need a repository skeleton that separates core, experiments, tests, UI.
 Attempted Change: Created folder structure, stubs, docs templates (scaffolding assisted by an AI tool - declare in acknowledgement).
 Observed Result: `pytest` runs: 1 passed, remaining tests skipped as TODO; placeholder scripts run.
@@ -55,5 +55,4 @@ Observed Result: `python -m pytest -v` passed with 13 tests passed and 14
 tests skipped.
 Decision: Counting must include every character evaluation, including the
 mismatching comparison.
-Next Step: Run the test suite and correct the implementation or hand derivation
-if either disagrees, then commit and open the Phase 4 pull request.
+Next Step: Phase 5: implement trace_search and format_trace
