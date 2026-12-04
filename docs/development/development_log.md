@@ -50,9 +50,11 @@ Next Step: Add hand-derived operation-counter tests.
 Date: 2026-11-24
 Question/Defect: The operation counters had no independently checked evidence,
 and the counter-test placeholder was skipped.
-Attempted Change: Derived expected counts by hand for ATATA/ATA, ACGT/TT,The ATATA/ATA total (7) was cross-checked against a figure from an AI tool; the other three cases were derived by hand before running the tests
+Attempted Change: Derived expected counts by hand for ATATA/ATA, ACGT/TT,
 AAAA/AA, and ACG/ACGT; replaced the counter placeholder with explicit tests
-and kept only the oracle placeholder skipped.
+and kept only the oracle placeholder skipped. The ATATA/ATA total (7) was
+cross-checked against a figure from an AI tool; the other three cases were
+derived by hand before running the tests.
 Observed Result: `python -m pytest -v` passed with 13 tests passed and 14
 tests skipped.
 Decision: Counting must include every character evaluation, including the
