@@ -37,10 +37,12 @@ Next Step: Implement and test the Phase 3 matching loop.
 
 ### Entry 3
 Date: 2026-11-09
-Question/Defect: The loop range excluded the final possible start position.
-Attempted Change: Changed the loop to cover every window with
-`range(n - m + 1)`.
-Observed Result: ATATA/ATA now found the occurrence at start 2 as well.
+Question/Defect: (1) The loop range excluded the final possible start position.
+(2) A leftover line from the old docstring caused an IndentationError, which
+stopped pytest importing the package, so every test file failed at collection.
+Attempted Change: Changed the loop to `range(n - m + 1)` and removed the stray line.
+Observed Result: ATATA/ATA now found the occurrence at start 2 as well;
+the suite went to 11 passed, 15 skipped.
 Decision: The inclusive window range was correct.
 Next Step: Add hand-derived operation-counter tests.
 
@@ -50,7 +52,9 @@ Question/Defect: The operation counters had no independently checked evidence,
 and the counter-test placeholder was skipped.
 Attempted Change: Derived expected counts by hand for ATATA/ATA, ACGT/TT,
 AAAA/AA, and ACG/ACGT; replaced the counter placeholder with explicit tests
-and kept only the oracle placeholder skipped.
+and kept only the oracle placeholder skipped. The ATATA/ATA total (7) was
+cross-checked against a figure from an AI tool; the other three cases were
+derived by hand before running the tests.
 Observed Result: `python -m pytest -v` passed with 13 tests passed and 14
 tests skipped.
 Decision: Counting must include every character evaluation, including the
