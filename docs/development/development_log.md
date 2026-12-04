@@ -37,7 +37,12 @@ Next Step: Implement and test the Phase 3 matching loop.
 
 ### Entry 3
 Date: 2026-11-09
-Question/Defect: The loop range excluded the final possible start position.
+Question/Defect: (1) The loop range excluded the final possible start position.
+(2) A leftover line from the old docstring caused an IndentationError, which
+stopped pytest importing the package, so every test file failed at collection.
+Attempted Change: Changed the loop to `range(n - m + 1)` and removed the stray line.
+Observed Result: ATATA/ATA now found the occurrence at start 2 as well;
+the suite went to 11 passed, 15 skipped.
 Attempted Change: Changed the loop to cover every window with
 `range(n - m + 1)`.
 Observed Result: ATATA/ATA now found the occurrence at start 2 as well.

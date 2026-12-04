@@ -14,7 +14,7 @@ Consequences:
 
 ## D1 - Algorithm choice (DRAFT: fill in with your own evidence)
 Decision: Use naive exact matching as the assessed algorithm.
-Date: [9-11-26]
+Date: 2026-11-09
 Options considered: naive; KMP; [others you examined]
 Selected approach: naive
 Reason: Project 28 specifically assesses simple exact matching, and the project
@@ -42,6 +42,11 @@ AAAA/AA -> positions [0, 1, 2], 6 comparisons, 3 positions examined.
 The motif-longer-than-sequence case has 0 comparisons and 0 positions examined.
 Rejected alternative: counting only successful matches would hide the cost of
 failed character comparisons and would not reflect the implemented loop.
+Compared on ACGT/TT (3 windows, each fails on its first letter): counting all
+evaluations gives 3; counting only successful matches gives 0 although 3
+comparisons ran; counting windows only gives 3 but cannot tell cheap windows
+from expensive ones: AAAA/AAT and CCCC/AAT both examine 2 windows, yet cost
+6 and 2 comparisons.
 Consequences: comparisons range from at least n-m+1 for a failing first
 character in every window to at most (n-m+1)*m. This rule remains provisional
 until the instructor confirms the counting interpretation.

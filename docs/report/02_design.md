@@ -11,6 +11,9 @@ The search continues after a match so that overlapping occurrences are retained.
 ```
 validate sequence
 validate motif
+positions <- empty list
+comparisons <- 0
+positions_examined <- 0
 for each start from 0 through n-m:
     positions_examined <- positions_examined + 1
     matched <- true
