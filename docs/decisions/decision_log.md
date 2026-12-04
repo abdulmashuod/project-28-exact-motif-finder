@@ -52,3 +52,16 @@ character in every window to at most (n-m+1)*m. This rule remains provisional
 until the instructor confirms the counting interpretation.
 
 ## D3 - Generation rules and master seed (TODO, Phase 7)
+
+## D4 - Input contract (DRAFT: provisional until the instructor confirms)
+Decision: An empty sequence is valid (zero matches); lowercase is rejected, not
+converted; an empty motif is rejected.
+Date: 2026-11-09
+Options considered: reject the empty sequence; convert lowercase to uppercase.
+Selected approach: as in Decision.
+Reason: the brief says "uppercase A,C,G,T text and nonempty pattern", so only
+the pattern must be non-empty, and lowercase is outside the alphabet.
+Evidence: tests/test_validation.py (empty sequence accepted; "acgt" and empty
+motif rejected).
+Rejected alternative: silently converting lowercase would hide bad input.
+Consequences: pending instructor confirmation.

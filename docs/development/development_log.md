@@ -43,9 +43,6 @@ stopped pytest importing the package, so every test file failed at collection.
 Attempted Change: Changed the loop to `range(n - m + 1)` and removed the stray line.
 Observed Result: ATATA/ATA now found the occurrence at start 2 as well;
 the suite went to 11 passed, 15 skipped.
-Attempted Change: Changed the loop to cover every window with
-`range(n - m + 1)`.
-Observed Result: ATATA/ATA now found the occurrence at start 2 as well.
 Decision: The inclusive window range was correct.
 Next Step: Add hand-derived operation-counter tests.
 
@@ -53,7 +50,7 @@ Next Step: Add hand-derived operation-counter tests.
 Date: 2026-11-24
 Question/Defect: The operation counters had no independently checked evidence,
 and the counter-test placeholder was skipped.
-Attempted Change: Derived expected counts by hand for ATATA/ATA, ACGT/TT,
+Attempted Change: Derived expected counts by hand for ATATA/ATA, ACGT/TT,The ATATA/ATA total (7) was cross-checked against a figure from an AI tool; the other three cases were derived by hand before running the tests
 AAAA/AA, and ACG/ACGT; replaced the counter placeholder with explicit tests
 and kept only the oracle placeholder skipped.
 Observed Result: `python -m pytest -v` passed with 13 tests passed and 14
