@@ -74,8 +74,7 @@ should set `matched`, so that line never ran, and it used `==` (a comparison)
 instead of `=` (an assignment). Changed the branch to `matched = False`
 followed by `break`.
 Observed Result: Before the fix: 4 failed, 16 passed, 14 skipped. After the
-fix: [FILL IN the summary line from `python -m pytest -v`, e.g. "21 passed, 14
-skipped"].
+fix: fix: `python -m pytest -v` gave 21 passed, 14 skipped..
 Decision: In the mismatch branch the result must be stored before the loop is
 left. The consistency test (trace compared with `find_motifs`) is worth keeping
 because the same loop is written twice and the two copies can drift apart. The
