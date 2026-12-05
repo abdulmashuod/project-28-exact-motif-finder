@@ -60,3 +60,30 @@ tests skipped.
 Decision: Counting must include every character evaluation, including the
 mismatching comparison.
 Next Step: Phase 5: implement trace_search and format_trace
+
+### Entry 5
+Date: 2026-12-06
+Question/Defect: After implementing `trace_search` and `format_trace`, 4 of the
+new tracing tests failed. The trace marked every window as MATCH: ATATA/ATA
+gave [0, 1, 2] instead of [0, 2], ACGT/TT gave [0, 1, 2] instead of [], and
+AAAAAAAT/AAT gave [0, 1, 2, 3, 4, 5] instead of [5]. The comparison totals and
+the number of windows examined already agreed with `find_motifs`, so only the
+`matched` flag was wrong.
+Attempted Change: Read the mismatch branch. `break` came before the line that
+should set `matched`, so that line never ran, and it used `==` (a comparison)
+instead of `=` (an assignment). Changed the branch to `matched = False`
+followed by `break`.
+Observed Result: Before the fix: 4 failed, 16 passed, 14 skipped. After the
+fix: [FILL IN the summary line from `python -m pytest -v`, e.g. "21 passed, 14
+skipped"].
+Decision: In the mismatch branch the result must be stored before the loop is
+left. The consistency test (trace compared with `find_motifs`) is worth keeping
+because the same loop is written twice and the two copies can drift apart. The
+expected values in `test_trace_atata_ata_by_hand` ([True, False, True] and
+3, 1, 3 comparisons) come from the hand trace in
+`docs/report/03_correctness.md`, not from program output. The AI tool supplied
+the skeleton with blanks and, once the code was shared, pointed out both causes
+of the bug; the fix was then applied and tested locally.
+Next Step: Fill in the two personal test cases, save traces of them to
+`results/traces/` for the labelled alignment diagram, then Phase 6 (oracle and
+edge-case tests).
