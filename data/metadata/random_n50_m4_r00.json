@@ -1,0 +1,15 @@
+{
+  "id": "random_n50_m4_r00",
+  "family": "random",
+  "replicate": 0,
+  "n": 50,
+  "m": 4,
+  "motif": "GGTG",
+  "master_seed": 28,
+  "motif_seed": 17030638222876499295,
+  "sequence_seed": 11102655320593056110,
+  "parameters": {},
+  "rule": "every base drawn independently and uniformly from A, C, G, T (probability 1/4 each)",
+  "generator_version": "1.0",
+  "synthetic": true
+}

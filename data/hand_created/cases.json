@@ -1,0 +1,301 @@
+{
+ "_note": "Hand-designed cases. Expected values come from an independent reference, not from find_motifs.",
+ "cases": [
+  {
+   "id": "readme_example",
+   "description": "README example, overlapping",
+   "sequence": "ATATA",
+   "motif": "ATA",
+   "expected_positions": [
+    0,
+    2
+   ],
+   "expected_comparisons": 7,
+   "expected_positions_examined": 3
+  },
+  {
+   "id": "empty_sequence",
+   "description": "empty sequence is valid, no windows",
+   "sequence": "",
+   "motif": "A",
+   "expected_positions": [],
+   "expected_comparisons": 0,
+   "expected_positions_examined": 0
+  },
+  {
+   "id": "single_match",
+   "description": "one occurrence in the middle",
+   "sequence": "GGGATCCGG",
+   "motif": "ATC",
+   "expected_positions": [
+    3
+   ],
+   "expected_comparisons": 9,
+   "expected_positions_examined": 7
+  },
+  {
+   "id": "no_match",
+   "description": "motif absent",
+   "sequence": "ACGTACGT",
+   "motif": "GGG",
+   "expected_positions": [],
+   "expected_comparisons": 7,
+   "expected_positions_examined": 6
+  },
+  {
+   "id": "motif_equals_sequence",
+   "description": "m == n",
+   "sequence": "ACGT",
+   "motif": "ACGT",
+   "expected_positions": [
+    0
+   ],
+   "expected_comparisons": 4,
+   "expected_positions_examined": 1
+  },
+  {
+   "id": "motif_longer_than_sequence",
+   "description": "m > n, zero windows",
+   "sequence": "ACG",
+   "motif": "ACGTA",
+   "expected_positions": [],
+   "expected_comparisons": 0,
+   "expected_positions_examined": 0
+  },
+  {
+   "id": "match_at_start",
+   "description": "match at index 0",
+   "sequence": "ACGTTTT",
+   "motif": "ACG",
+   "expected_positions": [
+    0
+   ],
+   "expected_comparisons": 7,
+   "expected_positions_examined": 5
+  },
+  {
+   "id": "match_at_end",
+   "description": "match at last valid start",
+   "sequence": "TTTTACG",
+   "motif": "ACG",
+   "expected_positions": [
+    4
+   ],
+   "expected_comparisons": 7,
+   "expected_positions_examined": 5
+  },
+  {
+   "id": "overlap_all_same",
+   "description": "overlap at every position",
+   "sequence": "AAAAAA",
+   "motif": "AA",
+   "expected_positions": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "expected_comparisons": 10,
+   "expected_positions_examined": 5
+  },
+  {
+   "id": "overlap_periodic",
+   "description": "period-2 overlaps",
+   "sequence": "ACACACAC",
+   "motif": "ACAC",
+   "expected_positions": [
+    0,
+    2,
+    4
+   ],
+   "expected_comparisons": 14,
+   "expected_positions_examined": 5
+  },
+  {
+   "id": "single_char_motif",
+   "description": "m = 1, several hits",
+   "sequence": "ACGTAACG",
+   "motif": "A",
+   "expected_positions": [
+    0,
+    4,
+    5
+   ],
+   "expected_comparisons": 8,
+   "expected_positions_examined": 8
+  },
+  {
+   "id": "single_char_seq_match",
+   "description": "n = m = 1, match",
+   "sequence": "A",
+   "motif": "A",
+   "expected_positions": [
+    0
+   ],
+   "expected_comparisons": 1,
+   "expected_positions_examined": 1
+  },
+  {
+   "id": "single_char_seq_miss",
+   "description": "n = m = 1, mismatch",
+   "sequence": "A",
+   "motif": "C",
+   "expected_positions": [],
+   "expected_comparisons": 1,
+   "expected_positions_examined": 1
+  },
+  {
+   "id": "adjacent_non_overlap",
+   "description": "back-to-back matches",
+   "sequence": "ACGACG",
+   "motif": "ACG",
+   "expected_positions": [
+    0,
+    3
+   ],
+   "expected_comparisons": 8,
+   "expected_positions_examined": 4
+  },
+  {
+   "id": "separated_matches",
+   "description": "three separated hits",
+   "sequence": "TTGCATTGCATTGCA",
+   "motif": "TGCA",
+   "expected_positions": [
+    1,
+    6,
+    11
+   ],
+   "expected_comparisons": 24,
+   "expected_positions_examined": 12
+  },
+  {
+   "id": "near_miss_end",
+   "description": "a window differs only at its last char",
+   "sequence": "ACGTACGA",
+   "motif": "ACGT",
+   "expected_positions": [
+    0
+   ],
+   "expected_comparisons": 11,
+   "expected_positions_examined": 5
+  },
+  {
+   "id": "near_miss_start",
+   "description": "a window differs only at its first char",
+   "sequence": "TCGTACGT",
+   "motif": "ACGT",
+   "expected_positions": [
+    4
+   ],
+   "expected_comparisons": 8,
+   "expected_positions_examined": 5
+  },
+  {
+   "id": "long_partial_prefix",
+   "description": "repeated partial matches",
+   "sequence": "AAAAAC",
+   "motif": "AAC",
+   "expected_positions": [
+    3
+   ],
+   "expected_comparisons": 12,
+   "expected_positions_examined": 4
+  },
+  {
+   "id": "worst_case_small",
+   "description": "many comparisons, zero matches",
+   "sequence": "AAAAAAAA",
+   "motif": "AAAC",
+   "expected_positions": [],
+   "expected_comparisons": 20,
+   "expected_positions_examined": 5
+  },
+  {
+   "id": "ecori_like_site",
+   "description": "synthetic restriction-like site",
+   "sequence": "TTGAATTCAAGAATTCGG",
+   "motif": "GAATTC",
+   "expected_positions": [
+    2,
+    10
+   ],
+   "expected_comparisons": 23,
+   "expected_positions_examined": 13
+  },
+  {
+   "id": "all_bases",
+   "description": "uses all four letters",
+   "sequence": "ACGTACGTTGCA",
+   "motif": "TGCA",
+   "expected_positions": [
+    8
+   ],
+   "expected_comparisons": 14,
+   "expected_positions_examined": 9
+  },
+  {
+   "id": "tandem_repeat",
+   "description": "tandem repeat, overlap by 3",
+   "sequence": "CAGCAGCAGCAGCAG",
+   "motif": "CAGCAG",
+   "expected_positions": [
+    0,
+    3,
+    6,
+    9
+   ],
+   "expected_comparisons": 30,
+   "expected_positions_examined": 10
+  },
+  {
+   "id": "motif_len_n_minus_1",
+   "description": "m = n-1, two windows",
+   "sequence": "ACGTA",
+   "motif": "ACGT",
+   "expected_positions": [
+    0
+   ],
+   "expected_comparisons": 5,
+   "expected_positions_examined": 2
+  }
+ ],
+ "invalid": [
+  {
+   "id": "empty_motif",
+   "sequence": "ACGT",
+   "motif": ""
+  },
+  {
+   "id": "lowercase_sequence",
+   "sequence": "acgt",
+   "motif": "AC"
+  },
+  {
+   "id": "lowercase_motif",
+   "sequence": "ACGT",
+   "motif": "ac"
+  },
+  {
+   "id": "N_in_sequence",
+   "sequence": "ACGNT",
+   "motif": "AC"
+  },
+  {
+   "id": "U_in_motif",
+   "sequence": "ACGT",
+   "motif": "AU"
+  },
+  {
+   "id": "digit_in_sequence",
+   "sequence": "AC1T",
+   "motif": "AC"
+  },
+  {
+   "id": "space_in_motif",
+   "sequence": "ACGT",
+   "motif": "A C"
+  }
+ ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "random_n400_m8_r03",
+  "family": "random",
+  "replicate": 3,
+  "n": 400,
+  "m": 8,
+  "motif": "TGACACTT",
+  "master_seed": 28,
+  "motif_seed": 10469544205319239271,
+  "sequence_seed": 150222389088525304,
+  "parameters": {},
+  "rule": "every base drawn independently and uniformly from A, C, G, T (probability 1/4 each)",
+  "generator_version": "1.0",
+  "synthetic": true
+}

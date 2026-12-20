@@ -1,0 +1,9 @@
+{
+  "id": "motif_rich_n100_m2_r03",
+  "family": "motif_rich",
+  "replicate": 3,
+  "n": 100,
+  "m": 2,
+  "motif": "TC",
+  "sequence": "TTCTTTCATTCTACTTTCGTATTCAGCGTCTCTGAGTCTGTTCTGGTTCTCATTTCCTCCGGACTCTCATCCCTCGCCTCGTTCGGTACCACAGAATCGC"
+}

@@ -1,0 +1,9 @@
+{
+  "id": "motif_rich_n100_m4_r01",
+  "family": "motif_rich",
+  "replicate": 1,
+  "n": 100,
+  "m": 4,
+  "motif": "CTAC",
+  "sequence": "GACCTACTACTACTACTACAGGAGAGACCGTAAACATATTCCTACTACGGCTACGTCTTCTACTACTACTCTACTACCCTACTACCTACTGCCCCTCATG"
+}

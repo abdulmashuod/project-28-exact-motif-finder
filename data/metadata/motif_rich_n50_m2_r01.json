@@ -1,0 +1,18 @@
+{
+  "id": "motif_rich_n50_m2_r01",
+  "family": "motif_rich",
+  "replicate": 1,
+  "n": 50,
+  "m": 2,
+  "motif": "CG",
+  "master_seed": 28,
+  "motif_seed": 2769983364921493680,
+  "sequence_seed": 2555075352361296307,
+  "parameters": {
+    "density": 0.3,
+    "overlap_probability": 0.5
+  },
+  "rule": "uniform random background; then round(density * (n-m+1)) copies of the motif are written at random start positions; with probability overlap_probability a copy is placed at a self-overlapping shift of the previous copy (when the motif has one), so overlapping occurrences occur; later copies may overwrite earlier ones, so the true occurrences are always recomputed with the oracle",
+  "generator_version": "1.0",
+  "synthetic": true
+}

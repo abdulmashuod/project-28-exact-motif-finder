@@ -1,0 +1,12 @@
+{
+  "id": "random_n400_m4_r00",
+  "positions": [
+    58,
+    83,
+    285,
+    305,
+    330
+  ],
+  "matches": 5,
+  "source": "oracle_find_all"
+}

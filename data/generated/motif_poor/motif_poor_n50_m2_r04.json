@@ -1,0 +1,9 @@
+{
+  "id": "motif_poor_n50_m2_r04",
+  "family": "motif_poor",
+  "replicate": 4,
+  "n": 50,
+  "m": 2,
+  "motif": "TT",
+  "sequence": "CGGGAGACAGTGTGGTGAACACAAAGTAACACAGATCGTGGTCCAGGAGC"
+}

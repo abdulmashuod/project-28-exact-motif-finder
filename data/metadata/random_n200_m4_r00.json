@@ -1,0 +1,15 @@
+{
+  "id": "random_n200_m4_r00",
+  "family": "random",
+  "replicate": 0,
+  "n": 200,
+  "m": 4,
+  "motif": "TGTC",
+  "master_seed": 28,
+  "motif_seed": 3048121332041753235,
+  "sequence_seed": 16847008636870087052,
+  "parameters": {},
+  "rule": "every base drawn independently and uniformly from A, C, G, T (probability 1/4 each)",
+  "generator_version": "1.0",
+  "synthetic": true
+}

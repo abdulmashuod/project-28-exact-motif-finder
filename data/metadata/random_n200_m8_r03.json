@@ -1,0 +1,15 @@
+{
+  "id": "random_n200_m8_r03",
+  "family": "random",
+  "replicate": 3,
+  "n": 200,
+  "m": 8,
+  "motif": "ATAGACTG",
+  "master_seed": 28,
+  "motif_seed": 606855929444907434,
+  "sequence_seed": 1707008881560898040,
+  "parameters": {},
+  "rule": "every base drawn independently and uniformly from A, C, G, T (probability 1/4 each)",
+  "generator_version": "1.0",
+  "synthetic": true
+}

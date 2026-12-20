@@ -1,0 +1,15 @@
+{
+  "id": "motif_poor_n200_m4_r01",
+  "family": "motif_poor",
+  "replicate": 1,
+  "n": 200,
+  "m": 4,
+  "motif": "CAAT",
+  "master_seed": 28,
+  "motif_seed": 1043725993179803072,
+  "sequence_seed": 694968853195634599,
+  "parameters": {},
+  "rule": "uniform random background; then every occurrence of the motif is destroyed by changing one character of that window to a base that creates no new occurrence; repeated until the motif occurs 0 times",
+  "generator_version": "1.0",
+  "synthetic": true
+}

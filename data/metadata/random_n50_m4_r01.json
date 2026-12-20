@@ -1,0 +1,15 @@
+{
+  "id": "random_n50_m4_r01",
+  "family": "random",
+  "replicate": 1,
+  "n": 50,
+  "m": 4,
+  "motif": "TATC",
+  "master_seed": 28,
+  "motif_seed": 15761903666947186524,
+  "sequence_seed": 5094184933787275544,
+  "parameters": {},
+  "rule": "every base drawn independently and uniformly from A, C, G, T (probability 1/4 each)",
+  "generator_version": "1.0",
+  "synthetic": true
+}

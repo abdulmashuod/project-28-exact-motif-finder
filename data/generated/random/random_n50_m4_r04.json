@@ -1,0 +1,9 @@
+{
+  "id": "random_n50_m4_r04",
+  "family": "random",
+  "replicate": 4,
+  "n": 50,
+  "m": 4,
+  "motif": "GGAC",
+  "sequence": "GACAATGACTAACAGCAACCACGGGAAATGGATAATCTGCCAGATCCCAC"
+}

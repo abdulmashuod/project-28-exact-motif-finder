@@ -1,0 +1,13 @@
+{
+  "id": "random_n100_m2_r03",
+  "positions": [
+    62,
+    73,
+    84,
+    85,
+    92,
+    95
+  ],
+  "matches": 6,
+  "source": "oracle_find_all"
+}

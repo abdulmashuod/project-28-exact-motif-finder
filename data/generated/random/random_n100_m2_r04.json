@@ -1,0 +1,9 @@
+{
+  "id": "random_n100_m2_r04",
+  "family": "random",
+  "replicate": 4,
+  "n": 100,
+  "m": 2,
+  "motif": "GG",
+  "sequence": "AGATGACAACGCGCCGGCCTTCAAAAAGCTGGGCTTCCTTAGTGAAAGCGTTGAGGATGCGGTTAACTAGTCTTGTGGTGGGATGGCCCAATATTGTGGT"
+}

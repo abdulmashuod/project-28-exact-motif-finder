@@ -1,0 +1,9 @@
+{
+  "id": "random_n50_m8_r03",
+  "family": "random",
+  "replicate": 3,
+  "n": 50,
+  "m": 8,
+  "motif": "CACTAACC",
+  "sequence": "GGGTAACCTTTTCCAATAGAGAGTTCATGGGTGGAGCAAGGTAAAGTGAC"
+}

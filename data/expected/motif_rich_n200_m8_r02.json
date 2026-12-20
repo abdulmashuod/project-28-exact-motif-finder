@@ -1,0 +1,19 @@
+{
+  "id": "motif_rich_n200_m8_r02",
+  "positions": [
+    3,
+    11,
+    19,
+    48,
+    70,
+    92,
+    104,
+    113,
+    142,
+    159,
+    181,
+    189
+  ],
+  "matches": 12,
+  "source": "oracle_find_all"
+}

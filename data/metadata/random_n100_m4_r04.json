@@ -1,0 +1,15 @@
+{
+  "id": "random_n100_m4_r04",
+  "family": "random",
+  "replicate": 4,
+  "n": 100,
+  "m": 4,
+  "motif": "AAGT",
+  "master_seed": 28,
+  "motif_seed": 4984327082322621388,
+  "sequence_seed": 14684809272947579378,
+  "parameters": {},
+  "rule": "every base drawn independently and uniformly from A, C, G, T (probability 1/4 each)",
+  "generator_version": "1.0",
+  "synthetic": true
+}

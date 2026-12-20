@@ -1,6 +1,6 @@
 {
-  "_note": "Official Project 28 scope. master_seed is a PLACEHOLDER: choose it yourself and record it in the decision log before generating data.",
-  "master_seed": null,
+  "_note": "Official Project 28 scope. master_seed was chosen by the team and must be recorded in docs/decisions (decision log).",
+  "master_seed": 28,
   "sequence_lengths": [
     50,
     100,
@@ -19,16 +19,18 @@
   ],
   "family_parameters": {
     "random": {
-      "_todo": "e.g. uniform base probabilities (document your rule)"
+      "_rule": "every base drawn independently and uniformly from A, C, G, T (probability 1/4 each)"
     },
     "motif_rich": {
-      "_todo": "e.g. planted motif copies / target density (document your rule)"
+      "_rule": "uniform random background; then round(density * (n-m+1)) copies of the motif are written at random start positions; with probability overlap_probability a copy is placed at a self-overlapping shift of the previous copy (when the motif has one), so overlapping occurrences occur; later copies may overwrite earlier ones, so the true occurrences are always recomputed with the oracle",
+      "density": 0.3,
+      "overlap_probability": 0.5
     },
     "motif_poor": {
-      "_todo": "e.g. sequence built to avoid the motif (document your rule)"
+      "_rule": "uniform random background; then every occurrence of the motif is destroyed by changing one character of that window to a base that creates no new occurrence; repeated until the motif occurs 0 times"
     }
   },
-  "replicates_per_setting": null,
+  "replicates_per_setting": 5,
   "timing": {
     "enabled": false,
     "warmup_runs": 1,

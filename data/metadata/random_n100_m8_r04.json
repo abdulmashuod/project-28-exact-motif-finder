@@ -1,0 +1,15 @@
+{
+  "id": "random_n100_m8_r04",
+  "family": "random",
+  "replicate": 4,
+  "n": 100,
+  "m": 8,
+  "motif": "TGACCATA",
+  "master_seed": 28,
+  "motif_seed": 18250445750026073429,
+  "sequence_seed": 5939585880219665300,
+  "parameters": {},
+  "rule": "every base drawn independently and uniformly from A, C, G, T (probability 1/4 each)",
+  "generator_version": "1.0",
+  "synthetic": true
+}

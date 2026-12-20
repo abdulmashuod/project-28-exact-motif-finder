@@ -1,0 +1,15 @@
+{
+  "id": "random_n400_m2_r01",
+  "family": "random",
+  "replicate": 1,
+  "n": 400,
+  "m": 2,
+  "motif": "TA",
+  "master_seed": 28,
+  "motif_seed": 244372921746716238,
+  "sequence_seed": 16082784471715215385,
+  "parameters": {},
+  "rule": "every base drawn independently and uniformly from A, C, G, T (probability 1/4 each)",
+  "generator_version": "1.0",
+  "synthetic": true
+}

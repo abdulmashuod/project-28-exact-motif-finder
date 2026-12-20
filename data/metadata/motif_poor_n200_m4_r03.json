@@ -1,0 +1,15 @@
+{
+  "id": "motif_poor_n200_m4_r03",
+  "family": "motif_poor",
+  "replicate": 3,
+  "n": 200,
+  "m": 4,
+  "motif": "TGCG",
+  "master_seed": 28,
+  "motif_seed": 12140961154367806101,
+  "sequence_seed": 115874684018183283,
+  "parameters": {},
+  "rule": "uniform random background; then every occurrence of the motif is destroyed by changing one character of that window to a base that creates no new occurrence; repeated until the motif occurs 0 times",
+  "generator_version": "1.0",
+  "synthetic": true
+}

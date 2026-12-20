@@ -1,0 +1,15 @@
+{
+  "id": "random_n400_m4_r02",
+  "family": "random",
+  "replicate": 2,
+  "n": 400,
+  "m": 4,
+  "motif": "GATC",
+  "master_seed": 28,
+  "motif_seed": 9548144203648422056,
+  "sequence_seed": 6488889664154723578,
+  "parameters": {},
+  "rule": "every base drawn independently and uniformly from A, C, G, T (probability 1/4 each)",
+  "generator_version": "1.0",
+  "synthetic": true
+}
