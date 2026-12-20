@@ -1,0 +1,14 @@
+{
+  "counts_run": "run_20261220T153610Z.csv",
+  "timing_run": "run_20261220T153610Z.csv",
+  "datasets": 180,
+  "settings": 36,
+  "all_within_derived_bounds": true,
+  "figures": [
+    "comparisons_vs_n.png",
+    "comparisons_vs_m.png",
+    "comparisons_per_alignment_by_family.png",
+    "time_vs_n.png"
+  ],
+  "note": "Evidence supports, but does not prove, the derived bounds."
+}
