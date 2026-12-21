@@ -221,9 +221,13 @@ def figures(summary, timing_rows, fig_dir: Path):
             vals.append(statistics.mean(p["per_window_mean"] for p in pts))
         xs = [k + (i - (len(families) - 1) / 2) * width for k in range(len(ms))]
         ax.bar(xs, vals, width, color=FAMILY_COLORS[fam], label=fam)
-    ax.plot(range(len(ms)), [expected_random_per_window(m) for m in ms],
-            "k_", markersize=26, mew=2,
-            label="derived expectation, uniform random DNA")
+    if "random" in families:        # mark the derived expectation on the RANDOM bars
+        offset = (families.index("random") - (len(families) - 1) / 2) * width
+        for k, m in enumerate(ms):
+            ax.hlines(expected_random_per_window(m), k + offset - width / 2,
+                      k + offset + width / 2, colors="black", linewidth=2.5,
+                      label="derived expectation, uniform random DNA"
+                      if k == 0 else None)
     ax.set_xticks(range(len(ms)), [f"m = {m}" for m in ms])
     ax.set(xlabel="Motif length", ylabel="Mean comparisons per alignment",
            title="Comparisons per alignment by data family")
