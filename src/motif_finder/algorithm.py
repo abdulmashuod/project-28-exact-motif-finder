@@ -8,7 +8,7 @@ It must also NOT import plotting, timing, data generation, the oracle or UI code
 
 Notation: n = len(sequence), m = len(motif).
 Expected analysis (to be justified in docs/report/02_design.md & 03_correctness.md):
-    worst-case time O(n*m); auxiliary space: TBD from the final implementation.
+    worst-case time O(n*m); best case O(n); auxiliary space O(1) (plus O(k) for the output list).
 """
 from .models import MatchResult
 from .validation import validate_sequence, validate_motif

@@ -5,8 +5,9 @@ the implementation. Remove the skip marker once find_motifs exists.
 """
 import pytest
 from motif_finder import find_motifs
-
-PHASE6 = pytest.mark.skip(reason="TODO Phase 6: oracle not implemented yet")
+@PHASE6
+def test_matches_agree_with_oracle():
+    """TODO Phase 6: compare against oracle_find_all on many small inputs."""
 
 
 
