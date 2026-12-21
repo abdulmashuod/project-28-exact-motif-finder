@@ -311,7 +311,10 @@ python scripts/generate_results.py           # tables and figures
 | [`docs/decisions/decision_log.md`](docs/decisions/decision_log.md) | decisions and reasons |
 
 ## Future interactive UI
-See `ui/README.md`. Planned for Phase 13 (optional); it will only use the core public API.
+## Interactive UI
+Run `python ui/app.py` to open a small web page where you can enter a sequence and a motif,
+see every match highlighted, the comparison counts, and a step-by-step trace.
+Details: `ui/README.md`. It uses only the core public API.
 
 ## Academic integrity and acknowledgement
 We used the AI tool Claude (and GitHub Copilot for commit messages) as permitted assistance: for discussing the

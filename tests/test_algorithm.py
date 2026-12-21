@@ -5,11 +5,6 @@ the implementation. Remove the skip marker once find_motifs exists.
 """
 import pytest
 from motif_finder import find_motifs
-@PHASE6
-def test_matches_agree_with_oracle():
-    """TODO Phase 6: compare against oracle_find_all on many small inputs."""
-
-
 
 def test_fixture_cases_match_expected(expected_cases):
     for case in expected_cases["cases"]:
@@ -41,6 +36,3 @@ def test_motif_longer_than_sequence_has_zero_counts():
     assert result.positions_examined == 0
 
 
-@PHASE6
-def test_matches_agree_with_oracle():
-    """TODO Phase 6: compare against oracle_find_all on many small inputs."""
